@@ -1,0 +1,91 @@
+   
+
+   /* .App{
+    padding: 30px;
+   } */
+
+   /* .recipe-container{
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    margin-top: 30px;
+    background-color: dark-gray;
+   } */
+
+
+   /* .title{
+      font-weight: 300;
+   }
+
+   .all-recipe{
+     width: 80%;
+  
+     background-color:yellow;
+   }
+   .one-recipe{
+      width: 30%;
+      background-color: aqua;
+   }
+   .recipe-img{
+      width: 100%;
+      background-color: gray;
+   } */
+   
+
+   /*  */
+   /*  */
+
+   
+
+   .recipe-container{
+      width: 80%;
+   
+      background-color: gray;
+      padding-top: 50px;
+      padding-bottom: 50px;
+   }
+
+
+   
+   .all-recipe{
+      width: 100%;
+      /* background-color: yellow; */
+      padding: 10px 10px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+   }
+   .one-recipe{
+      width: 30%;
+      /* background-color: gray; */
+      height: 500px;
+      margin-bottom: 20px;
+   }
+   .recipe-img{
+      width: 100%;
+      height: 200px;
+      width: 100%;
+      /* background-color:plum; */
+      overflow: hidden;
+      object-fit: cover;
+
+      
+   }
+   .padd{
+      padding:10px
+   }
+   .icon-container{
+      display: flex;
+      justify-content: space-between;
+   }
+   .icon{
+      font-size: 30px;
+      margin-top: 20px;
+   }
+   .container-create{
+      width: 80%;
+   
+      background-color: gray;
+      padding-top: 50px;
+      padding-bottom: 50px;
+   }
